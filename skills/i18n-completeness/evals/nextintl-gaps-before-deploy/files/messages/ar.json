@@ -1,0 +1,37 @@
+{
+  "nav": {
+    "home": "الرئيسية",
+    "pricing": "الأسعار",
+    "docs": "التوثيق",
+    "signIn": "تسجيل الدخول"
+  },
+  "hero": {
+    "title": "أطلق تطبيقك بكل اللغات",
+    "subtitle": "ترجمات تبقى متزامنة مع الكود الخاص بك.",
+    "cta": "ابدأ تجربة مجانية",
+    "secondaryCta": "احجز عرضًا توضيحيًا"
+  },
+  "pricing": {
+    "title": "أسعار بسيطة للفرق المتنامية",
+    "perMonth": "{price} شهريًا",
+    "seats": "{count, plural, zero {لا مقاعد} one {مقعد واحد} two {مقعدان} few {# مقاعد} many {# مقعدًا} other {# مقعد}}",
+    "contactSales": "تحدث إلى فريق المبيعات"
+  },
+  "cart": {
+    "items": "{count, plural, zero {لا عناصر} one {عنصر واحد} two {عنصران} few {# عناصر} many {# عنصرًا}}",
+    "greeting": "مرحبًا بعودتك، {name}!",
+    "checkout": "المتابعة إلى الدفع",
+    "empty": "سلة التسوق فارغة",
+    "remove": "هل تريد إزالة <b>{product}</b> من سلتك؟"
+  },
+  "account": {
+    "title": "إعدادات الحساب",
+    "lastLogin": "آخر تسجيل دخول: {date}",
+    "deleteWarning": "لا يمكن التراجع عن حذف حسابك."
+  },
+  "footer": {
+    "copyright": "© {year} Northwind Labs. جميع الحقوق محفوظة.",
+    "privacy": "سياسة الخصوصية",
+    "terms": "شروط الخدمة"
+  }
+}

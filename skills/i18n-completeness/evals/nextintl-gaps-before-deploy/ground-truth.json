@@ -1,0 +1,9 @@
+{
+  "missing": [["de", "cart.checkout"], ["de", "cart.empty"], ["ja", "hero.cta"], ["ja", "footer.privacy"]],
+  "used_in_code_missing_everywhere": [["*", "hero.badge", "components/Hero.tsx:8"]],
+  "placeholder_mismatch": [["tr", "cart.greeting", "{isim} instead of {name}"]],
+  "plural_without_other": [["ar", "cart.items"]],
+  "untranslated": [["de", "hero.subtitle"], ["tr", "hero.cta"]],
+  "not_problems": ["ja pricing.seats / cart.items with only `other` (correct for Japanese)",
+                   "footer.copyright brand name 'Northwind Labs' kept in every locale"]
+}

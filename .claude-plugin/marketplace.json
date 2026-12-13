@@ -1,0 +1,13 @@
+{
+  "name": "i18n-completeness-skill",
+  "owner": {
+    "name": "orcnd"
+  },
+  "plugins": [
+    {
+      "name": "i18n-completeness",
+      "source": "./",
+      "description": "Checks that every locale of an app has every translation key before deploy (missing and orphan keys, keys used in code but defined nowhere, placeholder and ICU plural errors, values left in English) and fills the gaps with real translations. next-intl, i18next, vue-i18n, Rails, Laravel, gettext."
+    }
+  ]
+}

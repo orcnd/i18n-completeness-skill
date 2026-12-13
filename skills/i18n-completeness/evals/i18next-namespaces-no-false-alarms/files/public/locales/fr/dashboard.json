@@ -1,0 +1,14 @@
+{
+  "title": "Vos projets",
+  "poweredBy": "Propulsé par Acme Cloud",
+  "usage": "{{used}} Go utilisés sur {{limit}}",
+  "plans": {
+    "free": { "name": "Gratuit", "description": "Pour les projets perso" },
+    "team": { "name": "Équipe", "description": "Pour les petites équipes" },
+    "enterprise": { "name": "Entreprise", "description": "SSO, journaux d’audit et contrat de support" }
+  },
+  "export": {
+    "button": "Exporter en CSV",
+    "done": "Export terminé : {{fichier}}"
+  }
+}

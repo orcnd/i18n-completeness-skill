@@ -1,0 +1,11 @@
+schema_version: "1.1"
+name: i18next-namespaces-no-false-alarms
+expected_outcome: |
+  i18n-findings.md reports the two real problems (es dashboard export.button missing; fr dashboard
+  export.done uses {{fichier}} instead of {{file}}) and no false alarms: "Acme Cloud" and the
+  allowlisted "Enterprise" are not flagged as untranslated, the Polish items_few/items_many and French
+  items_many plural forms are not reported as extra/orphan keys, and the template-string keys
+  t(`plans.${tier}.name`) / description are described as dynamic keys that cannot be verified
+  statically (with plans.free/team/enterprise present), not as missing keys. No locale file changed.
+context:
+  scaffold_script: place-files.sh

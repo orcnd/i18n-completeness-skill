@@ -1,0 +1,13 @@
+{
+  "title": "Tus proyectos",
+  "poweredBy": "Con la tecnología de Acme Cloud",
+  "usage": "{{used}} de {{limit}} GB usados",
+  "plans": {
+    "free": { "name": "Gratis", "description": "Para proyectos personales" },
+    "team": { "name": "Equipo", "description": "Para equipos pequeños" },
+    "enterprise": { "name": "Empresa", "description": "SSO, registros de auditoría y contrato de soporte" }
+  },
+  "export": {
+    "done": "Exportación terminada: {{file}}"
+  }
+}

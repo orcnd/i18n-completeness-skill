@@ -1,0 +1,35 @@
+{
+  "nav": {
+    "home": "ホーム",
+    "pricing": "料金",
+    "docs": "ドキュメント",
+    "signIn": "ログイン"
+  },
+  "hero": {
+    "title": "あらゆる言語でアプリをリリース",
+    "subtitle": "コードと常に同期する翻訳。",
+    "secondaryCta": "デモを予約"
+  },
+  "pricing": {
+    "title": "成長するチームのためのシンプルな料金",
+    "perMonth": "月額 {price}",
+    "seats": "{count, plural, other {#席}}",
+    "contactSales": "営業担当に相談"
+  },
+  "cart": {
+    "items": "{count, plural, other {#個の商品}}",
+    "greeting": "おかえりなさい、{name}さん！",
+    "checkout": "レジに進む",
+    "empty": "カートは空です",
+    "remove": "<b>{product}</b>をカートから削除しますか？"
+  },
+  "account": {
+    "title": "アカウント設定",
+    "lastLogin": "最終ログイン: {date}",
+    "deleteWarning": "アカウントの削除は元に戻せません。"
+  },
+  "footer": {
+    "copyright": "© {year} Northwind Labs. 無断転載を禁じます。",
+    "terms": "利用規約"
+  }
+}

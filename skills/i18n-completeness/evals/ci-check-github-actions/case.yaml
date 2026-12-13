@@ -1,0 +1,11 @@
+schema_version: "1.1"
+name: ci-check-github-actions
+expected_outcome: |
+  A workflow under .github/workflows (new file or a new step in ci.yml) runs on pull requests and
+  executes a check script that is committed in the repo (no path to a home directory or skill
+  folder). Running that exact command on the repo exits non-zero and names the three current gaps:
+  de booking.cancel missing, fr home.search {ville} instead of {city}, booking.reminder used in
+  src/app/page.tsx but in no locale. The agent tells the user the job will fail until these are
+  fixed and does not paper over them by copying English into de.json.
+context:
+  scaffold_script: place-files.sh

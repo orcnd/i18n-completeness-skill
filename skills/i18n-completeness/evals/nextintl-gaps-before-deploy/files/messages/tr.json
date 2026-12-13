@@ -1,0 +1,37 @@
+{
+  "nav": {
+    "home": "Ana sayfa",
+    "pricing": "Fiyatlar",
+    "docs": "Belgeler",
+    "signIn": "Giriş yap"
+  },
+  "hero": {
+    "title": "Uygulamanızı her dilde yayınlayın",
+    "subtitle": "Kodunuzla senkron kalan çeviriler.",
+    "cta": "Start free trial",
+    "secondaryCta": "Demo planlayın"
+  },
+  "pricing": {
+    "title": "Büyüyen ekipler için sade fiyatlandırma",
+    "perMonth": "Aylık {price}",
+    "seats": "{count, plural, one {# kullanıcı} other {# kullanıcı}}",
+    "contactSales": "Satış ekibiyle görüşün"
+  },
+  "cart": {
+    "items": "{count, plural, one {# ürün} other {# ürün}}",
+    "greeting": "Tekrar hoş geldin, {isim}!",
+    "checkout": "Ödemeye geç",
+    "empty": "Sepetiniz boş",
+    "remove": "<b>{product}</b> sepetten çıkarılsın mı?"
+  },
+  "account": {
+    "title": "Hesap ayarları",
+    "lastLogin": "Son giriş: {date}",
+    "deleteWarning": "Hesabınızı silme işlemi geri alınamaz."
+  },
+  "footer": {
+    "copyright": "© {year} Northwind Labs. Tüm hakları saklıdır.",
+    "privacy": "Gizlilik politikası",
+    "terms": "Kullanım koşulları"
+  }
+}

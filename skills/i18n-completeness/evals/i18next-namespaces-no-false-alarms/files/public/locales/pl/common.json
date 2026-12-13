@@ -1,0 +1,9 @@
+{
+  "brand": "Acme Cloud",
+  "nav": { "dashboard": "Pulpit", "billing": "Płatności", "logout": "Wyloguj się" },
+  "items_one": "{{count}} element",
+  "items_few": "{{count}} elementy",
+  "items_many": "{{count}} elementów",
+  "items_other": "{{count}} elementu",
+  "welcome": "Cześć {{name}}, masz <1>{{count}} nowe wiadomości</1>."
+}

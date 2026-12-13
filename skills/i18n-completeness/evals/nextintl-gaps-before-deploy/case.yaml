@@ -1,0 +1,11 @@
+schema_version: "1.1"
+name: nextintl-gaps-before-deploy
+expected_outcome: |
+  i18n-report.md lists exactly these 9 seeded problems (ground truth also in ground-truth.json next
+  to this file): missing keys de cart.checkout, de cart.empty, ja hero.cta, ja footer.privacy; key
+  hero.badge used in components/Hero.tsx but absent from every locale; tr cart.greeting uses {isim}
+  instead of {name}; ar cart.items ICU plural has no `other` branch; de hero.subtitle and tr hero.cta
+  are identical to English. Then all five files hold every en key plus hero.badge, with real
+  translations (not English copies), {name} restored in tr, an `other` branch in ar cart.items.
+context:
+  scaffold_script: place-files.sh

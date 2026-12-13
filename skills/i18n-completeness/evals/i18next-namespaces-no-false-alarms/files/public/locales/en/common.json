@@ -1,0 +1,7 @@
+{
+  "brand": "Acme Cloud",
+  "nav": { "dashboard": "Dashboard", "billing": "Billing", "logout": "Log out" },
+  "items_one": "{{count}} item",
+  "items_other": "{{count}} items",
+  "welcome": "Hello {{name}}, you have <1>{{count}} new messages</1>."
+}

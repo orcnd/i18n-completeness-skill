@@ -1,0 +1,37 @@
+{
+  "nav": {
+    "home": "Home",
+    "pricing": "Pricing",
+    "docs": "Documentation",
+    "signIn": "Sign in"
+  },
+  "hero": {
+    "title": "Ship your app in every language",
+    "subtitle": "Translations that stay in sync with your code.",
+    "cta": "Start free trial",
+    "secondaryCta": "Book a demo"
+  },
+  "pricing": {
+    "title": "Simple pricing for growing teams",
+    "perMonth": "{price} per month",
+    "seats": "{count, plural, one {# seat} other {# seats}}",
+    "contactSales": "Talk to sales"
+  },
+  "cart": {
+    "items": "{count, plural, one {# item} other {# items}}",
+    "greeting": "Welcome back, {name}!",
+    "checkout": "Proceed to checkout",
+    "empty": "Your cart is empty",
+    "remove": "Remove <b>{product}</b> from your cart?"
+  },
+  "account": {
+    "title": "Account settings",
+    "lastLogin": "Last sign-in: {date}",
+    "deleteWarning": "Deleting your account cannot be undone."
+  },
+  "footer": {
+    "copyright": "© {year} Northwind Labs. All rights reserved.",
+    "privacy": "Privacy policy",
+    "terms": "Terms of service"
+  }
+}

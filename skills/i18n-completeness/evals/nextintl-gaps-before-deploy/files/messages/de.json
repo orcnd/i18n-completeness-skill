@@ -1,0 +1,35 @@
+{
+  "nav": {
+    "home": "Startseite",
+    "pricing": "Preise",
+    "docs": "Dokumentation",
+    "signIn": "Anmelden"
+  },
+  "hero": {
+    "title": "Veröffentliche deine App in jeder Sprache",
+    "subtitle": "Translations that stay in sync with your code.",
+    "cta": "Kostenlos testen",
+    "secondaryCta": "Demo buchen"
+  },
+  "pricing": {
+    "title": "Einfache Preise für wachsende Teams",
+    "perMonth": "{price} pro Monat",
+    "seats": "{count, plural, one {# Platz} other {# Plätze}}",
+    "contactSales": "Mit dem Vertrieb sprechen"
+  },
+  "cart": {
+    "items": "{count, plural, one {# Artikel} other {# Artikel}}",
+    "greeting": "Willkommen zurück, {name}!",
+    "remove": "<b>{product}</b> aus dem Warenkorb entfernen?"
+  },
+  "account": {
+    "title": "Kontoeinstellungen",
+    "lastLogin": "Letzte Anmeldung: {date}",
+    "deleteWarning": "Das Löschen deines Kontos kann nicht rückgängig gemacht werden."
+  },
+  "footer": {
+    "copyright": "© {year} Northwind Labs. Alle Rechte vorbehalten.",
+    "privacy": "Datenschutzerklärung",
+    "terms": "Nutzungsbedingungen"
+  }
+}

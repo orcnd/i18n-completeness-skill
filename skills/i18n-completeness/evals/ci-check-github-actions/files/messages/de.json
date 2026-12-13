@@ -1,0 +1,10 @@
+{
+  "home": {
+    "title": "Finde einen Tisch in deiner Nähe",
+    "search": "{city} durchsuchen",
+    "results": "{count, plural, =0 {Keine Restaurants} one {# Restaurant} other {# Restaurants}}"
+  },
+  "booking": {
+    "confirm": "Für {guests} Gäste um {time} buchen"
+  }
+}

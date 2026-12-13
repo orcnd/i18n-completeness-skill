@@ -1,0 +1,20 @@
+# Fails the job when a locale misses keys, breaks placeholders/plurals/tags,
+# or the code uses a key that no locale has. Script: scripts/i18n_check.py (stdlib Python).
+name: i18n check
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  i18n:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check translations
+        # add --strict to also fail on values copied from the source locale
+        run: python3 scripts/i18n_check.py .

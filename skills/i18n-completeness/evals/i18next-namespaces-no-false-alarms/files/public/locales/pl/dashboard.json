@@ -1,0 +1,14 @@
+{
+  "title": "Twoje projekty",
+  "poweredBy": "Działa na Acme Cloud",
+  "usage": "Wykorzystano {{used}} z {{limit}} GB",
+  "plans": {
+    "free": { "name": "Darmowy", "description": "Do projektów pobocznych" },
+    "team": { "name": "Zespół", "description": "Dla małych zespołów" },
+    "enterprise": { "name": "Enterprise", "description": "SSO, logi audytowe i umowa wsparcia" }
+  },
+  "export": {
+    "button": "Eksportuj do CSV",
+    "done": "Eksport zakończony: {{file}}"
+  }
+}

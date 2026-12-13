@@ -1,0 +1,11 @@
+{
+  "home": {
+    "title": "Trouvez une table près de chez vous",
+    "search": "Rechercher {ville}",
+    "results": "{count, plural, =0 {Aucun restaurant} one {# restaurant} other {# restaurants}}"
+  },
+  "booking": {
+    "confirm": "Réserver pour {guests} personnes à {time}",
+    "cancel": "Annuler la réservation"
+  }
+}
