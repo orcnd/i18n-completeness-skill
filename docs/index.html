@@ -1,8 +1,8 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>i18n-completeness · Claude skill</title><meta name="description" content="Checks every locale against the source and the keys the code uses, then has Claude fill the gaps with real translations instead of copied English.">
+<title>i18n-completeness · Claude skill</title><link rel="icon" type="image/svg+xml" href="assets/logo.svg"><meta name="description" content="Checks every locale against the source and the keys the code uses, then has Claude fill the gaps with real translations instead of copied English.">
 <style>
-:root{--bg:#f6f4ef;--ink:#1d1f1c;--muted:#5d625a;--line:#e2ded4;--acc:#1f6b4f;--soft:#e3efe8;--surf:#fffdf9;--grey:#beb9b0}
+:root{--bg:#f4efe3;--ink:#1e2a3a;--muted:#6b6658;--line:#ddd4c0;--acc:#b8352a;--soft:#f3e2dc;--surf:#fbf8f0;--grey:#c9bfa8}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Avenir Next",system-ui,sans-serif}
 .wrap{max-width:1040px;margin:0 auto;padding:0 28px}
 section{min-height:100vh;display:flex;align-items:center;border-bottom:1px solid var(--line);padding:72px 0}
@@ -11,7 +11,7 @@ section>.wrap{width:100%}
 h1{font:500 clamp(40px,6vw,76px)/1.02 ui-monospace,Menlo,monospace;letter-spacing:-.02em;margin:0 0 22px}
 h2{font:500 clamp(28px,3.6vw,44px)/1.1 Georgia,serif;margin:0 0 28px}
 .lede{font:400 clamp(21px,2.4vw,28px)/1.35 Georgia,serif;max-width:30ch;margin:0 0 30px}
-.gif{width:100%;border-radius:12px;border:1px solid var(--line);display:block}
+.fig{width:100%;height:auto;border-radius:18px;display:block}
 .btn{display:inline-block;padding:12px 18px;border-radius:999px;background:var(--ink);color:#fff;text-decoration:none;font-weight:600;transition:transform .15s,background .15s}
 .btn:hover{background:var(--acc);transform:translateY(-1px)}
 ol.steps{list-style:none;padding:0;margin:0;display:grid;gap:14px;counter-reset:s}
@@ -27,7 +27,7 @@ ol.steps li::before{content:counter(s);position:absolute;left:18px;top:14px;widt
 table{width:100%;border-collapse:collapse;background:var(--surf);border:1px solid var(--line);border-radius:10px;overflow:hidden}
 th,td{text-align:left;padding:12px 16px;border-bottom:1px solid var(--line);font-size:15px}th{font-size:13px;color:var(--muted)}
 td.n{font-weight:600;color:var(--acc)}td.m{color:var(--muted)}code{font:14px ui-monospace,Menlo,monospace}
-pre{background:#1d1f1c;color:#e9e6dd;border-radius:10px;padding:20px 22px;font:14px/1.7 ui-monospace,Menlo,monospace;overflow:auto}
+pre{background:#1e2a3a;color:#e9e6dd;border-radius:10px;padding:20px 22px;font:14px/1.7 ui-monospace,Menlo,monospace;overflow:auto}
 ul.imp{padding-left:20px}ul.imp li{margin-bottom:8px}
 .reveal{opacity:0;transform:translateY(16px);transition:opacity .7s,transform .7s}.reveal.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}.bar{transition:none}}
@@ -35,12 +35,12 @@ ul.imp{padding-left:20px}ul.imp li{margin-bottom:8px}
 <section><div class="wrap">
 <p class="eyebrow">Claude skill · orcnd · MIT</p><h1>i18n-completeness</h1><p class="lede">Checks every locale against the source and the keys the code uses, then has Claude fill the gaps with real translations instead of copied English.</p>
 <p><a class="btn" href="https://github.com/orcnd/i18n-completeness-skill">View on GitHub</a></p>
-<img class="gif reveal" src="demo.gif" alt="Animated overview of i18n-completeness: how it works, test results, install commands">
+<img class="fig reveal" src="assets/header.svg" alt="i18n-completeness: a passport page of translation keys and locales, with one missing stamp">
 </div></section>
-<section><div class="wrap reveal"><h2>How it works</h2><ol class="steps"><li>Auto-detect the message layout (next-intl, i18next, Rails, Laravel, gettext)</li><li>Compare each locale with the source: missing, extra, placeholders, plurals, tags, copied English</li><li>Scan code for t()/useTranslations/Trans/__() keys; dynamic keys become &#x27;cannot verify&#x27;</li><li>Fill gaps from context, keep placeholders, give each language its plural forms</li><li>Vendor the script and a workflow so CI fails on new gaps</li></ol></div></section>
+<section><div class="wrap reveal"><h2>Passport control</h2><img class="fig" src="assets/how-it-works.svg" alt="Five desks: find the message files, check each locale, check the code, fill the gaps, guard CI"></div></section>
+<section><div class="wrap reveal"><h2>A stamp sheet</h2><img class="fig" src="assets/stamp-sheet.svg" alt="Stamp sheet from the first test fixture: ar has a plural gap, de and ja miss 2 keys each, tr has a placeholder mismatch; 7 failing issues"></div></section>
 <section><div class="wrap reveal"><h2>Test results with Sonnet</h2>
-<div class="legend"><span><i style="background:var(--grey)"></i>without the skill</span><span><i style="background:var(--acc)"></i>with the skill</span></div>
-<div class="bars" id="bars"><div class="grp"><div class="bar o" data-h="83%"><span>83%</span></div><div class="bar w" data-h="100%"><span>100%</span></div></div></div><div class="lbl"><div>iteration 1</div></div>
+<img class="fig" src="assets/results.svg" alt="Sonnet test results: 100% with the skill, 83% without">
 <p style="color:var(--muted);font-size:14px;margin-top:22px">Each case runs the same prompt with and without the skill through <code>claude -p --model sonnet</code>; a separate Sonnet run grades every assertion against the files and transcript. Sonnet cost for all test runs: $1.22.</p>
 </div></section>
 <section><div class="wrap reveal"><h2>Test cases</h2>
@@ -53,6 +53,6 @@ ul.imp{padding-left:20px}ul.imp li{margin-bottom:8px}
 # or
 npx skills add orcnd/i18n-completeness-skill</pre></div></section>
 <script>
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');e.target.querySelectorAll('.bar').forEach(b=>b.style.height=b.dataset.h)}}),{threshold:.25});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in')}}),{threshold:.25});
 document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
 </script></body></html>

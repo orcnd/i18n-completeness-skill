@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 440" width="1200" height="440" role="img" aria-label="Example stamp sheet from the first test fixture: missing keys in de and ja, a placeholder mismatch in tr, a plural gap in ar">
+<style>.s{font-family:ui-sans-serif,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}</style>
+<rect width="1200" height="440" rx="24" fill="#f4efe3"/>
+<text x="48" y="58" class="s" font-size="24" font-weight="700" fill="#1e2a3a">A stamp sheet: the script on the first test fixture</text>
+<text x="48" y="88" class="s" font-size="16" fill="#6b6658">Source en has 23 keys, 5 locales, 8 code files. A stamp means clean. Red numbers are gaps; “same as en” is a warning.</text>
+<text x="250" y="132" text-anchor="middle" class="s" font-size="15" font-weight="700" fill="#6b6658">missing</text>
+<text x="410" y="132" text-anchor="middle" class="s" font-size="15" font-weight="700" fill="#6b6658">placeholder</text>
+<text x="570" y="132" text-anchor="middle" class="s" font-size="15" font-weight="700" fill="#6b6658">plural</text>
+<text x="730" y="132" text-anchor="middle" class="s" font-size="15" font-weight="700" fill="#6b6658">same as en</text>
+<text x="64" y="172" class="m" font-size="19" font-weight="700" fill="#1e2a3a">en</text>
+<text x="104" y="172" class="s" font-size="13" fill="#6b6658">source</text>
+<circle cx="250" cy="166" r="14" fill="none" stroke="#1e2a3a" stroke-width="2" opacity="0.55"/><circle cx="250" cy="166" r="4" fill="#1e2a3a" opacity="0.55"/>
+<circle cx="410" cy="166" r="14" fill="none" stroke="#1e2a3a" stroke-width="2" opacity="0.55"/><circle cx="410" cy="166" r="4" fill="#1e2a3a" opacity="0.55"/>
+<circle cx="570" cy="166" r="14" fill="none" stroke="#1e2a3a" stroke-width="2" opacity="0.55"/><circle cx="570" cy="166" r="4" fill="#1e2a3a" opacity="0.55"/>
+<circle cx="730" cy="166" r="14" fill="none" stroke="#1e2a3a" stroke-width="2" opacity="0.55"/><circle cx="730" cy="166" r="4" fill="#1e2a3a" opacity="0.55"/>
+<text x="64" y="224" class="m" font-size="19" font-weight="700" fill="#1e2a3a">ar</text>
+<circle cx="250" cy="218" r="14" fill="none" stroke="#1e2a3a" stroke-width="2" opacity="0.55"/><circle cx="250" cy="218" r="4" fill="#1e2a3a" opacity="0.55"/>
+<circle cx="410" cy="218" r="14" fill="none" stroke="#1e2a3a" stroke-width="2" opacity="0.55"/><circle cx="410" cy="218" r="4" fill="#1e2a3a" opacity="0.55"/>
+<circle cx="570" cy="218" r="17" fill="none" stroke="#d8473a" stroke-width="2.5" stroke-dasharray="4 4"/>
+<text x="570" y="224" text-anchor="middle" class="s" font-size="16" font-weight="700" fill="#d8473a">1</text>
+<circle cx="730" cy="218" r="14" fill="none" stroke="#1e2a3a" stroke-width="2" opacity="0.55"/><circle cx="730" cy="218" r="4" fill="#1e2a3a" opacity="0.55"/>
+<text x="64" y="276" class="m" font-size="19" font-weight="700" fill="#1e2a3a">de</text>
+<circle cx="250" cy="270" r="17" fill="none" stroke="#d8473a" stroke-width="2.5" stroke-dasharray="4 4"/>
+<text x="250" y="276" text-anchor="middle" class="s" font-size="16" font-weight="700" fill="#d8473a">2</text>
+<circle cx="410" cy="270" r="14" fill="none" stroke="#1e2a3a" stroke-width="2" opacity="0.55"/><circle cx="410" cy="270" r="4" fill="#1e2a3a" opacity="0.55"/>
+<circle cx="570" cy="270" r="14" fill="none" stroke="#1e2a3a" stroke-width="2" opacity="0.55"/><circle cx="570" cy="270" r="4" fill="#1e2a3a" opacity="0.55"/>
+<circle cx="730" cy="270" r="17" fill="none" stroke="#d8473a" stroke-width="2.5" stroke-dasharray="4 4"/>
+<text x="730" y="276" text-anchor="middle" class="s" font-size="16" font-weight="700" fill="#d8473a">1</text>
+<text x="64" y="328" class="m" font-size="19" font-weight="700" fill="#1e2a3a">ja</text>
+<circle cx="250" cy="322" r="17" fill="none" stroke="#d8473a" stroke-width="2.5" stroke-dasharray="4 4"/>
+<text x="250" y="328" text-anchor="middle" class="s" font-size="16" font-weight="700" fill="#d8473a">2</text>
+<circle cx="410" cy="322" r="14" fill="none" stroke="#1e2a3a" stroke-width="2" opacity="0.55"/><circle cx="410" cy="322" r="4" fill="#1e2a3a" opacity="0.55"/>
+<circle cx="570" cy="322" r="14" fill="none" stroke="#1e2a3a" stroke-width="2" opacity="0.55"/><circle cx="570" cy="322" r="4" fill="#1e2a3a" opacity="0.55"/>
+<circle cx="730" cy="322" r="14" fill="none" stroke="#1e2a3a" stroke-width="2" opacity="0.55"/><circle cx="730" cy="322" r="4" fill="#1e2a3a" opacity="0.55"/>
+<text x="64" y="380" class="m" font-size="19" font-weight="700" fill="#1e2a3a">tr</text>
+<circle cx="250" cy="374" r="14" fill="none" stroke="#1e2a3a" stroke-width="2" opacity="0.55"/><circle cx="250" cy="374" r="4" fill="#1e2a3a" opacity="0.55"/>
+<circle cx="410" cy="374" r="17" fill="none" stroke="#d8473a" stroke-width="2.5" stroke-dasharray="4 4"/>
+<text x="410" y="380" text-anchor="middle" class="s" font-size="16" font-weight="700" fill="#d8473a">1</text>
+<circle cx="570" cy="374" r="14" fill="none" stroke="#1e2a3a" stroke-width="2" opacity="0.55"/><circle cx="570" cy="374" r="4" fill="#1e2a3a" opacity="0.55"/>
+<circle cx="730" cy="374" r="17" fill="none" stroke="#d8473a" stroke-width="2.5" stroke-dasharray="4 4"/>
+<text x="730" y="380" text-anchor="middle" class="s" font-size="16" font-weight="700" fill="#d8473a">1</text>
+<rect x="900" y="120" width="252" height="270" rx="14" fill="#fbf8f0" stroke="#c9bfa8" stroke-width="2"/>
+<text x="922" y="160" class="s" font-size="15.5" font-weight="700" fill="#1e2a3a">Also flagged</text>
+<text x="922" y="186" class="s" font-size="15.5" font-weight="400" fill="#1e2a3a">hero.badge is used in</text>
+<text x="922" y="212" class="s" font-size="15.5" font-weight="400" fill="#1e2a3a">Hero.tsx but missing</text>
+<text x="922" y="238" class="s" font-size="15.5" font-weight="400" fill="#1e2a3a">from en.</text>
+<text x="922" y="290" class="s" font-size="15.5" font-weight="400" fill="#1e2a3a">tr renamed {name}</text>
+<text x="922" y="316" class="s" font-size="15.5" font-weight="400" fill="#1e2a3a">to {isim}.</text>
+<text x="922" y="368" class="m" font-size="14" font-weight="700" fill="#d8473a">RESULT: FAIL, 7 issues</text>
+</svg>
